@@ -29,9 +29,12 @@ html {
 
 body {
   display: flex;
-  min-height: 100vh;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
   margin: 0;
   flex-direction: column;
+  overflow: hidden;
   background: var(--color-background);
   color: var(--color-bark);
   font-family: "Roboto", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -40,7 +43,11 @@ body {
 }
 
 .page-content {
+  display: flex;
   flex: 1;
+  min-height: 0;
+  flex-direction: column;
+  overflow: hidden;
 }
 
 a {
