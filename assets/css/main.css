@@ -144,6 +144,7 @@
   border-radius: 0.65rem;
   background: var(--color-background);
   color: var(--color-forest);
+  cursor: pointer;
   font-weight: 700;
   text-align: center;
   transition: background 160ms ease, transform 160ms ease;
