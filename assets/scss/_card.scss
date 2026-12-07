@@ -14,8 +14,7 @@
 }
 
 .card-contents {
- color: #e2ffe2;
- text-shadow: 1px 1px 5px #000000;
+ color: var(--color-background);
  margin: 10px;
  display: flex;
  flex-direction: column;
@@ -48,7 +47,6 @@
 }
 
 .card:hover .card-inner {
-  background: blue;
   transform: rotateY(180deg);
 }
 
@@ -61,14 +59,14 @@
 }
 
 .card-front {
-  background-color: #bbb;
-  color: black;
+  background-color: var(--color-surface);
+  color: var(--color-slate);
 }
 
 /* Style the back side */
 .card-back {
-  background-color: dodgerblue;
-  color: white;
+  background-color: var(--color-forest);
+  color: var(--color-background);
   transform: rotateY(180deg);
 }
 
