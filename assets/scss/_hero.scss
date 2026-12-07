@@ -28,7 +28,7 @@ label {
 }
  
 #state-selector {
- background-color: #4CAF50; 
+ background-color: var(--color-forest);
  text-shadow: 1px 1px 4px #000000;
  border: none;
  color: whitesmoke;
@@ -55,7 +55,7 @@ label {
 }
 
 a {
- color: #4CAF50;
+ color: var(--color-forest);
  text-decoration: none;
 }
 

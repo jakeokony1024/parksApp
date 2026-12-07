@@ -3,9 +3,23 @@
 @import "header";
 @import "hero";
 
+$color-background: #f5f3ed;
+$color-forest: #24634a;
+$color-slate: #34434a;
+$color-slate-light: #53636a;
+$color-surface: #e8e5dc;
+
+:root {
+ --color-background: #{$color-background};
+ --color-forest: #{$color-forest};
+ --color-slate: #{$color-slate};
+ --color-slate-light: #{$color-slate-light};
+ --color-surface: #{$color-surface};
+}
+
 body {
  font-family: "Roboto", sans-serif;
- background: rgb(184, 184, 184);
+ background: var(--color-background);
  margin: 0;
  height: 0;
  min-height: 100vh;
@@ -14,7 +28,7 @@ body {
 }
 
 a {
- color: #4CAF50;
+ color: var(--color-forest);
 }
 
 .page-content {

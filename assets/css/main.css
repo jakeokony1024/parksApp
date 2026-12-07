@@ -4,9 +4,17 @@
 ////////////////////////////
 */
 
+:root {
+  --color-background: #f5f3ed;
+  --color-forest: #24634a;
+  --color-slate: #34434a;
+  --color-slate-light: #53636a;
+  --color-surface: #e8e5dc;
+}
+
 body {
   font-family: "Roboto", sans-serif;
-  background: #b8b8b8;
+  background: var(--color-background);
   margin: 0;
   height: 0;
   min-height: 100vh;
@@ -20,7 +28,7 @@ body {
 }
 
 a {
-  color: #679259;
+  color: var(--color-forest);
 }
 
 .page-content {
@@ -43,7 +51,7 @@ a {
 
 .header-container {
   height: 4em;
-  background: #686868;
+  background: var(--color-slate);
 }
 
 .logo {
@@ -91,7 +99,7 @@ label {
 }
 
 #state-selector {
-  background-color: #679259;
+  background-color: var(--color-forest);
   text-shadow: 1px 1px 4px #000000;
   border: none;
   color: whitesmoke;
@@ -108,16 +116,16 @@ label {
 }
 /* 
 potential backgrounds
-#63765d 
-#679259
-#789544
+#24634a
+#34434a
+#53636a
 */
 
 #states {
   cursor: pointer;
   padding: 0 1rem;
   border-radius: 5px;
-  background: #83AEC7;
+  background: var(--color-slate-light);
   color: #ffff;
   text-shadow: 0px 1px 1px #000000, 0 0 1px #000000;
 }
@@ -220,7 +228,7 @@ potential backgrounds
 }
 
 .card-front {
-  background-color: #bbb;
+  background-color: var(--color-surface);
   color: black;
 }
 
@@ -229,7 +237,7 @@ potential backgrounds
 }
 
 .card-front-img-cont {
-  background: #679259;
+  background: var(--color-forest);
   height: 300px;
   overflow: hidden;
 }
@@ -240,7 +248,7 @@ potential backgrounds
 }
 
 .card-back {
-  background-color: #679259;
+  background-color: var(--color-forest);
   color: white;
   transform: rotateY(180deg);
 }
@@ -299,7 +307,7 @@ potential backgrounds
 
 .park-link {
   width: 100%;
-  background-color: grey;
+  background-color: var(--color-slate-light);
   padding: 10px;
   border-radius: 0 0 5px 5px; 
 }
@@ -320,7 +328,7 @@ footer {
 }
 
 .footer-container {
-  background: #686868;
+  background: var(--color-slate);
   padding: 10px;
 }
 
@@ -408,7 +416,7 @@ footer {
 }
 
 a {
-  color: #679259;
+  color: var(--color-forest);
   text-decoration: none;
 }
 /*# sourceMappingURL=main.css.map */
