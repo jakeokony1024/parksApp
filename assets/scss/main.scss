@@ -3,17 +3,17 @@
 @import "header";
 @import "hero";
 
-$color-background: #f5f3ed;
-$color-forest: #24634a;
-$color-slate: #34434a;
-$color-slate-light: #53636a;
-$color-surface: #e8e5dc;
+$color-background: #f5f1e7;
+$color-forest: #496b4b;
+$color-bark: #655548;
+$color-bark-light: #725b45;
+$color-surface: #e8dfcf;
 
 :root {
  --color-background: #{$color-background};
  --color-forest: #{$color-forest};
- --color-slate: #{$color-slate};
- --color-slate-light: #{$color-slate-light};
+ --color-bark: #{$color-bark};
+ --color-bark-light: #{$color-bark-light};
  --color-surface: #{$color-surface};
 }
 

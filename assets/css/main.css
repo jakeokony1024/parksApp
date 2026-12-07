@@ -5,11 +5,11 @@
 */
 
 :root {
-  --color-background: #f5f3ed;
-  --color-forest: #24634a;
-  --color-slate: #34434a;
-  --color-slate-light: #53636a;
-  --color-surface: #e8e5dc;
+  --color-background: #f5f1e7;
+  --color-forest: #496b4b;
+  --color-bark: #655548;
+  --color-bark-light: #725b45;
+  --color-surface: #e8dfcf;
 }
 
 body {
@@ -51,7 +51,7 @@ a {
 
 .header-container {
   height: 4em;
-  background: var(--color-slate);
+  background: var(--color-bark);
 }
 
 .logo {
@@ -120,16 +120,16 @@ label {
 }
 /* 
 potential backgrounds
-#24634a
-#34434a
-#53636a
+#496b4b
+#655548
+#725b45
 */
 
 #states {
   cursor: pointer;
   padding: 0 1rem;
   border-radius: 5px;
-  background: var(--color-slate-light);
+  background: var(--color-bark-light);
   color: #ffff;
   text-shadow: 0px 1px 1px #000000, 0 0 1px #000000;
 }
@@ -233,7 +233,7 @@ potential backgrounds
 
 .card-front {
   background-color: var(--color-surface);
-  color: var(--color-slate);
+  color: var(--color-bark);
 }
 
 .activity-list > .card-title {
@@ -311,7 +311,7 @@ potential backgrounds
 
 .park-link {
   width: 100%;
-  background-color: var(--color-slate-light);
+  background-color: var(--color-bark-light);
   padding: 10px;
   border-radius: 0 0 5px 5px; 
 }
@@ -332,7 +332,7 @@ footer {
 }
 
 .footer-container {
-  background: var(--color-slate);
+  background: var(--color-bark);
   padding: 10px;
 }
 
