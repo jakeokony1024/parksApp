@@ -1,36 +1,57 @@
-@import "card";
-@import "footer";
-@import "header";
-@import "hero";
-
 $color-background: #f5f1e7;
 $color-forest: #496b4b;
 $color-bark: #655548;
 $color-bark-light: #725b45;
 $color-surface: #e8dfcf;
 
+@import "card";
+@import "footer";
+@import "header";
+@import "hero";
+
 :root {
- --color-background: #{$color-background};
- --color-forest: #{$color-forest};
- --color-bark: #{$color-bark};
- --color-bark-light: #{$color-bark-light};
- --color-surface: #{$color-surface};
+  color-scheme: light;
+  --color-background: #{$color-background};
+  --color-forest: #{$color-forest};
+  --color-bark: #{$color-bark};
+  --color-bark-light: #{$color-bark-light};
+  --color-surface: #{$color-surface};
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--color-background);
 }
 
 body {
- font-family: "Roboto", sans-serif;
- background: var(--color-background);
- margin: 0;
- height: 0;
- min-height: 100vh;
- display: flex;
- flex-direction: column;
-}
-
-a {
- color: var(--color-forest);
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  flex-direction: column;
+  background: var(--color-background);
+  color: var(--color-bark);
+  font-family: "Roboto", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
 }
 
 .page-content {
- flex: 1;
+  flex: 1;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+  }
 }

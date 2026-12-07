@@ -1,13 +1,19 @@
 .header-container {
- height: 4em;
- background: var(--color-bark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 4.5rem;
+  padding: .5rem 1.5rem;
+  background: var(--color-bark);
 }
 
 .logo {
- display: flex;
- justify-content: center;
+  display: flex;
+  justify-content: center;
 }
 
 .header-logo {
- height: 50px;
+  display: block;
+  width: auto;
+  height: 3rem;
 }
