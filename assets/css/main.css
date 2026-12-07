@@ -218,7 +218,8 @@ footer {
 .header-container {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
+  gap: 1rem;
   min-height: 4.5rem;
   padding: 0.5rem 1.5rem;
   background: var(--color-bark);
@@ -233,6 +234,15 @@ footer {
   display: block;
   width: auto;
   height: 3rem;
+}
+
+.site-title {
+  margin: 0;
+  color: #fffdf6;
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  font-weight: 750;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
 }
 
 .hero-container {
@@ -257,27 +267,6 @@ footer {
   height: clamp(220px, 28vw, 390px);
   object-fit: cover;
   object-position: center 52%;
-}
-
-.centered {
-  position: absolute;
-  z-index: 1;
-  top: 50%;
-  left: clamp(1.5rem, 8vw, 8rem);
-  width: calc(100% - 3rem);
-  max-width: 850px;
-  margin: 0;
-  color: #fffdf6;
-  font-size: clamp(2.5rem, 7vw, 6rem);
-  font-weight: 750;
-  letter-spacing: -0.055em;
-  line-height: 0.98;
-  text-shadow: 0 3px 22px rgba(0, 0, 0, 0.28);
-  transform: translateY(-50%);
-}
-
-.title {
-  font-size: inherit;
 }
 
 .state-selection-container {
