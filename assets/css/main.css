@@ -69,6 +69,10 @@ a {
 
 .hero-image {
   width: 100%;
+  height: clamp(180px, 24vw, 340px);
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
 }
 
 .centered {

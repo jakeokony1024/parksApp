@@ -1,5 +1,8 @@
 .hero-image {
  width: 100%;
+ height: clamp(180px, 24vw, 340px);
+ object-fit: cover;
+ display: block;
 }
 
 .centered {
